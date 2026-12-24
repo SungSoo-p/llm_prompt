@@ -1,0 +1,11 @@
+# API 키가 들어 있는 파일 (절대 올리지 않는다)
+.env
+
+# 파이썬 가상 환경 폴더 (용량이 크고, 각자 새로 만들면 된다)
+.venv/
+
+# 파이썬이 자동으로 만드는 캐시
+__pycache__/
+
+# Streamlit 비밀 값 (API 키)
+.streamlit/secrets.toml

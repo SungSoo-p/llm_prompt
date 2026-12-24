@@ -1,0 +1,7 @@
+# Packages for this folder. Install: python -m pip install -r requirements.txt
+openai==3.74.1
+python-dotenv==1.2.4
+pydantic==2.14.4
+pandas==3.1.2
+openpyxl==3.1.5
+streamlit==1.69.0
